@@ -1,0 +1,72 @@
+# ---------------- Core App ----------------
+streamlit
+python-dotenv
+openai
+duckdb
+pandas
+numpy
+matplotlib
+plotly
+scikit-learn
+requests
+
+# ---------------- RAG & NLP ----------------
+rank-bm25
+wikipedia
+spacy==3.8.7
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+
+# ---------------- Data Profiling & Forecasting ----------------
+ydata-profiling
+prophet
+scipy
+networkx
+
+# ---------------- PDF / OCR / Image Input ----------------
+pytesseract
+pdfplumber
+pdf2image
+Pillow
+PyMuPDF
+
+# ---------------- Voice Mode (Speech + TTS) ----------------
+openai-whisper
+SpeechRecognition
+gTTS
+pyaudio
+
+# ---------------- Notebook / Code Analysis ----------------
+nbformat
+nbclient
+ruff
+bandit
+
+# ---------------- Knowledge Graph / Visualization ----------------
+neo4j
+graphviz
+
+# ---------------- API Connectors / Web ----------------
+duckduckgo-search
+newsapi-python
+beautifulsoup4
+lxml
+
+# ---------------- Advanced AI Interfaces ----------------
+langchain
+langchain-openai
+tiktoken
+chromadb
+faiss-cpu
+
+# ---------------- Multi-modal & Fine-tuning ----------------
+opencv-python
+torch
+transformers
+datasets
+
+# ---------------- Optional Dev & Utils ----------------
+pydantic
+tqdm
+colorama
+rich
+passlib[bcrypt]==1.7.4
